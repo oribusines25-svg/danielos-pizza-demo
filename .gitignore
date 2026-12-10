@@ -1,0 +1,4 @@
+# Internal files that are not part of the published site
+.claude/
+*.md
+publish.ps1
